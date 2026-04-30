@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 380" width="420" height="380">
+  <!-- House Left -->
+  <polygon points="60,160 130,90 200,160" fill="#E8C060"/>
+  <rect x="70" y="155" width="120" height="80" fill="#D4A830"/>
+  <circle cx="130" cy="118" r="9" fill="white" opacity="0.9"/>
+  <rect x="95" y="195" width="35" height="40" fill="white" opacity="0.8"/>
+  <rect x="150" y="195" width="25" height="25" fill="white" opacity="0.8"/>
+
+  <!-- House Center (taller) -->
+  <polygon points="160,150 240,65 320,150" fill="#E8C060"/>
+  <rect x="170" y="145" width="140" height="90" fill="#D4A830"/>
+  <circle cx="240" cy="103" r="10" fill="white" opacity="0.9"/>
+  <rect x="195" y="188" width="40" height="47" fill="white" opacity="0.8"/>
+  <rect x="250" y="188" width="30" height="28" fill="white" opacity="0.8"/>
+
+  <!-- House Right -->
+  <polygon points="220,160 290,90 360,160" fill="#E8C060"/>
+  <rect x="230" y="155" width="120" height="80" fill="#D4A830"/>
+  <circle cx="290" cy="118" r="9" fill="white" opacity="0.9"/>
+  <rect x="255" y="195" width="35" height="40" fill="white" opacity="0.8"/>
+  <rect x="300" y="195" width="25" height="25" fill="white" opacity="0.8"/>
+
+  <!-- Text: בית חיה מושקא -->
+  <text x="210" y="285" text-anchor="middle" font-family="David, Frank Ruehl, serif" font-size="44" font-weight="bold" fill="white" direction="rtl">בית חיה מושקא</text>
+
+  <!-- Text subtitle -->
+  <text x="210" y="325" text-anchor="middle" font-family="David, Frank Ruehl, serif" font-size="19" fill="#C8D8FF" direction="rtl">בית ספר על יסודי חב"ד חיפה והקריות</text>
+</svg>
